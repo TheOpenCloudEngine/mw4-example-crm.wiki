@@ -31,7 +31,7 @@ http localhost:8080/customer name="jjy"
 ```
 Then, your customer's URI is 'http://localhost:8080/customer/1'
 
-Post a ticket which raiser is the customer earlier by referencing the URI (not the contents):
+Post a ticket which raiser is the customer you added earlier by referencing the URI (not the contents):
 ```
 http localhost:8080/ticket content="test" raiser="http://localhost:8080/customer/1"
 ```
